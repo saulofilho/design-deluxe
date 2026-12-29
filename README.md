@@ -2,6 +2,8 @@
 
 A one-page portfolio design: soft pastel gradients over warm cream, a geometric sans for headlines and monospace uppercase labels.
 
+![The Design Deluxe page: a large headline over soft pastel gradients](.github/images/screenshot.webp)
+
 Plain HTML, CSS and JavaScript. No build step and no dependencies.
 
 ## Look and feel
